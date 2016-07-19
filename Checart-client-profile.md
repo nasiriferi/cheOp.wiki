@@ -54,7 +54,7 @@ Sium - Guest - (2 Person)
 
 Iftekher - Confirmed (1 Person)
 
-New Site(Rahat) - Confirmed (2 Person)
+New Site(Rahat) - Confirmed (7 Person)
 
 
 
