@@ -50,6 +50,8 @@ Kajol - Confirmed (1 Person)
 
 Sunny - Guest - (2 Person)
 
+Sium - Guest - (2 Person)
+
 
 
 
