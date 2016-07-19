@@ -52,6 +52,10 @@ Sunny - Guest - (2 Person)
 
 Sium - Guest - (2 Person)
 
+Iftekher - Confirmed (1 Person)
+
+New Site(Rahat) - Confirmed (2 Person)
+
 
 
 
