@@ -2,13 +2,14 @@ Link: http://soft-bd.com/ecommerce
 
 Unlimited posting
 
-
 Unlimited categories and subcategories
 
-
 Unlimited attributes groups (sizes, colors…)
+
 Unlimited combinations (red, green, S, M, L…)
+
 Unlimited products combinations (red, size XL)
+
 Automatic combinations generator
 Unlimited products characteristics
 Unlimited pictures with automatic resizing
