@@ -10,12 +10,8 @@ Interested - Mahfuj Masum - 01716849986- Can't reach over phone. - Details have 
 
 Interested - Ashfaque -  01756812104 Can't reach over phone. - Details have been sent via e-mail - Sunny
 
-Interested -Masud Rana - 01680367411
+Interested - Md. Abu Jafor - 01812460280 - out of dhaka
 
-Interested - Joy Shikdar - 01710384848
+Interested - Pial - 01686886589 - Call Not received
 
-Interested - Md. Abu Jafor - 01812460280
-
-Interested - Pial - 01686886589
-
-Interested- Client Bangla motor - 01817548443
+Interested- Client Bangla motor - 01817548443 - App-28th Aug
